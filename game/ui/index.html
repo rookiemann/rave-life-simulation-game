@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rave Life</title>
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- SCREEN: Opening                                     -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <div id="screen-opening" class="screen active">
+    <div class="opening-container">
+      <div class="opening-title">
+        <h1>RAVE LIFE</h1>
+        <p class="subtitle">1995</p>
+      </div>
+      <div class="opening-narrative">
+        <p id="narrative-text" class="typewriter"></p>
+      </div>
+      <div id="choice-area" class="choice-area hidden">
+        <!-- Choices rendered by JS -->
+      </div>
+      <div id="opening-footer" class="opening-footer hidden">
+        <button id="btn-enter" class="btn-enter">ENTER THE CITY</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- SCREEN: Game Board                                  -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <div id="screen-game" class="screen">
+    <!-- Top bar: player stats -->
+    <div id="hud-bar" class="hud-bar">
+      <div class="hud-item">
+        <span class="hud-label">CASH</span>
+        <span id="hud-cash" class="hud-value">$25,000</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">HEAT</span>
+        <div class="heat-bar"><div id="hud-heat-fill" class="heat-fill" style="width:0%"></div></div>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">REP</span>
+        <span id="hud-rep" class="hud-value">0</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">DRUG</span>
+        <span id="hud-drug" class="hud-value drug-tag">--</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">CITY</span>
+        <span id="hud-city" class="hud-value">--</span>
+      </div>
+      <div class="hud-time">
+        <span id="hud-clock">12:00 AM</span>
+        <span id="hud-date">Jan 1, 1995</span>
+      </div>
+    </div>
+
+    <!-- Main game area -->
+    <div class="game-main">
+      <!-- Left: Location view -->
+      <div id="location-panel" class="location-panel">
+        <div class="location-header">
+          <h2 id="location-name">--</h2>
+          <span id="location-type" class="location-tag">--</span>
+        </div>
+        <div id="location-people" class="people-grid">
+          <!-- People present rendered by JS -->
+        </div>
+        <div id="location-actions" class="location-actions">
+          <!-- Context actions rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Center: Chat / interaction area -->
+      <div id="chat-panel" class="chat-panel">
+        <div class="chat-header">
+          <div id="chat-with" class="chat-with">
+            <span id="chat-name">--</span>
+            <span id="chat-role" class="chat-role-tag">--</span>
+          </div>
+          <button id="btn-end-chat" class="btn-small hidden">END CHAT</button>
+        </div>
+        <div id="chat-messages" class="chat-messages">
+          <div class="chat-empty">
+            <p>Approach someone to start a conversation.</p>
+          </div>
+        </div>
+        <div id="chat-input-area" class="chat-input-area hidden">
+          <input id="chat-input" type="text" placeholder="Say something..." autocomplete="off">
+          <button id="btn-send" class="btn-send">SEND</button>
+        </div>
+      </div>
+
+      <!-- Right: Phone -->
+      <div id="phone-panel" class="phone-panel">
+        <div class="phone-shell">
+          <div class="phone-screen-frame">
+            <div class="phone-header">
+              <span class="phone-carrier">BELL ATLANTIC</span>
+              <span class="phone-signal">||||</span>
+            </div>
+            <div id="phone-screen" class="phone-screen">
+              <div class="phone-menu">
+                <div class="phone-menu-title">CONTACTS</div>
+                <div id="phone-contacts" class="phone-contacts">
+                  <p class="phone-empty">No contacts yet.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="phone-label">MOTOROLA</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/chat.js"></script>
+  <script src="js/opening.js"></script>
+  <script src="js/board.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

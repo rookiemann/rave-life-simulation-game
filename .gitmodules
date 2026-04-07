@@ -1,0 +1,6 @@
+[submodule "llama.cpp"]
+	path = llama.cpp
+	url = ./llama.cpp
+[submodule "llama.cpp-tq"]
+	path = llama.cpp-tq
+	url = https://github.com/TheTom/llama-cpp-turboquant.git
