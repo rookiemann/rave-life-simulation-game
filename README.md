@@ -141,7 +141,7 @@ When a dealer dies or gets life in prison, the simulation doesn't just respawn a
 ### 1. Clone
 
 ```bash
-git clone --recurse-submodules https://github.com/rookiemann/rave-life-simulation-game.git
+git clone --recurse-submodules https://github.com/aivrar/rave-life-simulation-game.git
 cd rave-life-simulation-game
 ```
 
